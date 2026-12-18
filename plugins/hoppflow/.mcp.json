@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hoppflow": {
+      "type": "http",
+      "url": "https://api.hoppflow.com/api/integrations/governed-mcp/"
+    }
+  }
+}

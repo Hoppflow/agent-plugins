@@ -1,0 +1,23 @@
+{
+  "name": "hoppflow",
+  "version": "0.1.0",
+  "description": "Governed company context from Hoppflow: cited answers from company records, your work, and changes saved under your own access. Anything that leaves the company waits for an approval in Hoppflow.",
+  "author": { "name": "Hoppflow", "url": "https://hoppflow.com" },
+  "homepage": "https://hoppflow.com",
+  "repository": "https://github.com/Hoppflow/agent-plugins",
+  "keywords": ["company-context", "citations", "approvals", "governance", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Hoppflow",
+    "shortDescription": "Governed company context with citations",
+    "longDescription": "Ask what the company knows and get cited answers. See your work and the approvals waiting on you. Draft updates, plans and briefs that are checked against company records. Tasks, notes and decisions save under your own access and are audited. Anything that leaves the company, or acts in a connected tool, waits for an approval in Hoppflow.",
+    "developerName": "Hoppflow",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://hoppflow.com",
+    "privacyPolicyURL": "https://hoppflow.com/privacy",
+    "termsOfServiceURL": "https://hoppflow.com/terms",
+    "defaultPrompt": ["Start my day in Hoppflow.", "Brief me on an account from Hoppflow.", "What changed this week in Hoppflow?"]
+  }
+}

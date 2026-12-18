@@ -1,0 +1,8 @@
+# Save as .codex/config.toml in the repository (Codex reads it in trusted projects),
+# or add the block to ~/.codex/config.toml. It holds a URL only, no secret.
+# Each person then signs in once with: codex mcp login hoppflow
+
+[mcp_servers.hoppflow]
+url = "https://api.hoppflow.com/api/integrations/governed-mcp/"
+# Ask before any Hoppflow tool that is not marked read-only.
+default_tools_approval_mode = "writes"

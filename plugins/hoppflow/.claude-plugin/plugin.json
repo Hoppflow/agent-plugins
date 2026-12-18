@@ -1,0 +1,13 @@
+{
+  "name": "hoppflow",
+  "displayName": "Hoppflow",
+  "version": "0.1.0",
+  "description": "Governed company context from Hoppflow: cited answers from company records, your work, and changes saved under your own access. Anything that leaves the company waits for an approval in Hoppflow.",
+  "author": { "name": "Hoppflow", "url": "https://hoppflow.com" },
+  "homepage": "https://hoppflow.com",
+  "privacyPolicyUrl": "https://hoppflow.com/privacy",
+  "termsOfServiceUrl": "https://hoppflow.com/terms",
+  "repository": "https://github.com/Hoppflow/agent-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["company-context", "citations", "approvals", "governance", "mcp"]
+}

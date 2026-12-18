@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "hoppflow": {
+      "source": { "source": "github", "repo": "Hoppflow/agent-plugins" },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "hoppflow@hoppflow": true
+  },
+  "allowedMcpServers": [
+    { "serverUrl": "https://api.hoppflow.com/*" }
+  ]
+}

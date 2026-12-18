@@ -1,0 +1,20 @@
+# Codex requirements.toml: allow the Hoppflow server and marketplace.
+# System file: /etc/codex/requirements.toml (macOS, Linux) or
+# %ProgramData%\OpenAI\Codex\requirements.toml (Windows), or paste it in the
+# Admin Console policy editor. Defining an mcp_servers allowlist turns off every
+# server that is not listed, so keep your other approved servers in the same file.
+
+# The server when a person adds it with "codex mcp add hoppflow".
+[mcp_servers.hoppflow]
+identity = { url = "https://api.hoppflow.com/api/integrations/governed-mcp/" }
+
+# The same server when it arrives inside the Hoppflow plugin.
+[plugins.hoppflow.mcp_servers.hoppflow]
+identity = { url = "https://api.hoppflow.com/api/integrations/governed-mcp/" }
+
+[marketplaces]
+restrict_to_allowed_sources = true
+
+[marketplaces.allowed_sources.hoppflow]
+source = "git"
+url = "https://github.com/Hoppflow/agent-plugins.git"

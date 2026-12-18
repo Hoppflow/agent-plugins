@@ -1,0 +1,13 @@
+{
+  "name": "hoppflow",
+  "description": "Hoppflow for AI coding and work agents: governed company context with citations.",
+  "owner": { "name": "Hoppflow", "url": "https://hoppflow.com" },
+  "plugins": [
+    {
+      "name": "hoppflow",
+      "source": "./plugins/hoppflow",
+      "description": "Governed company context from Hoppflow: cited answers from company records, your work, and changes saved under your own access. Anything that leaves the company waits for an approval in Hoppflow.",
+      "category": "productivity"
+    }
+  ]
+}
